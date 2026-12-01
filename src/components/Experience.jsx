@@ -2,7 +2,7 @@ import { Section, Reveal } from "./Section";
 import { experience } from "../data";
 
 const Experience = () => (
-  <Section id="experience" full num="01" kicker="Experience" title={<>Where I've <em>shipped</em></>}>
+  <Section id="experience" full num="01" kicker="Experience" title={<>Where I've <em>built</em></>}>
     <div className="space-y-12">
       {experience.map((x, i) => (
         <Reveal key={x.company} i={i} className="hover-card panel border-l-4 !border-l-signal p-5 md:p-7 shadow-[0_0_60px_-20px_rgb(79_124_255/0.45)]">

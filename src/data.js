@@ -8,11 +8,11 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/rohith0410",
   resume: "/Rohith_Ragavender_Resume.pdf",
   summary:
-    "I build production data ingestion, indexing and retrieval pipelines with Python, FastAPI, SQL databases and vector stores. Multi-tenant isolation, Celery/Redis background processing and token-cost tracking for enterprise clients in healthcare, legal, IT and education.",
+    "I build data ingestion, indexing and retrieval pipelines with Python, FastAPI, SQL databases and vector stores. Multi-tenant isolation, Celery/Redis background processing and token-cost tracking in in-house projects.",
 };
 
 export const stats = [
-  { value: "1+ yrs", label: "shipping AI in production" },
+  { value: "1+ yrs", label: "building AI systems" },
   { value: "100+", label: "LLM providers via LiteLLM" },
   { value: "<500ms", label: "voice pipeline latency" },
 ];
@@ -23,11 +23,11 @@ export const experience = [
     role: "AI/ML Engineer",
     when: "Feb 2026 – Present",
     points: [
-      "Engineered enterprise RAG systems for internal knowledge retrieval and document intelligence.",
+      "Engineered in-house RAG systems for internal knowledge retrieval and document intelligence.",
       "Architected retrieval pipelines with semantic search and metadata filtering on ChromaDB and Pinecone.",
-      "Built scalable FastAPI backends and document ingestion pipelines for enterprise clients.",
+      "Built scalable FastAPI backends and document ingestion pipelines for internal projects.",
       "Applied chunking strategies and source-grounded generation to control hallucinations.",
-      "Delivered AI proofs of concept and production solutions; mentored the team on AI/ML.",
+      "Built AI proofs of concept and internal prototypes; mentored the team on AI/ML.",
       "Developed anti-spoofing facial recognition pipelines for access control.",
     ],
   },
@@ -58,7 +58,7 @@ export const projects = [
   },
   {
     title: "MedBot",
-    sub: "Clinical knowledge assistant, Ganga Hospital",
+    sub: "Clinical knowledge assistant",
     role: "Full Stack AI",
     desc: "RAG with top-3 retrieval, a 0.30 similarity gate and source-cited answers, plus a document API for upload, extraction, indexing and admin.",
     stack: ["Python", "FastAPI", "ChromaDB", "LangChain"],

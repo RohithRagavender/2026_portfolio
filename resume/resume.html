@@ -1,0 +1,126 @@
+<!doctype html>
+<!--
+  Resume source. Export to PDF from the repo root (PowerShell):
+  Start-Process msedge -Wait -ArgumentList '--headless','--no-pdf-header-footer',"--print-to-pdf=$PWD\public\Rohith_Ragavender_Resume.pdf","file:///$($PWD.Path -replace '\\','/')/resume/resume.html"
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Rohith Ragavender C - Resume</title>
+<style>
+  @font-face { font-family: CM; src: url(fonts/cmu-serif-500-roman.woff2); }
+  @font-face { font-family: CM; src: url(fonts/cmu-serif-500-italic.woff2); font-style: italic; }
+  @font-face { font-family: CM; src: url(fonts/cmu-serif-700-roman.woff2); font-weight: bold; }
+  @page { size: letter; margin: 24pt 36pt; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font: 10pt/1.05 CM, serif; color: #000; width: 540pt; font-variant-ligatures: none; }
+  a { color: inherit; text-decoration: none; }
+  header { text-align: center; }
+  h1 { font-size: 18pt; line-height: 1.2; }
+  h2 { font-size: 11.5pt; border-bottom: .6pt solid #000; margin: 3pt 0 1pt; }
+  h3 { font-size: 10pt; }
+  .row { display: flex; justify-content: space-between; gap: 8pt; }
+  .skills { display: grid; grid-template-columns: 108pt 1fr; }
+  ul { padding-left: 11pt; }
+  .entry + .entry { margin-top: 1pt; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Rohith Ragavender C</h1>
+  <p>Data Engineer | AI/ML Engineer</p>
+  <p>Coimbatore, Tamil Nadu, India - 641010 | +91 6379851657 | <a href="mailto:rohithragavender@gmail.com">rohithragavender@gmail.com</a></p>
+  <p><a href="https://www.linkedin.com/in/rohith0410">linkedin.com/in/rohith0410</a> | <a href="https://www.rohithragavender.in">www.rohithragavender.in</a></p>
+</header>
+
+<h2>Summary</h2>
+<p>Data and AI engineer who builds data ingestion, indexing, and retrieval pipelines with Python, FastAPI, SQL databases, and vector stores. Built multi-tenant data isolation, Celery/Redis background processing, and token and cost tracking in in-house projects. Skilled in Pandas, SQLAlchemy, Docker, and AWS, with hands-on experience building low-latency, fault-tolerant backend systems.</p>
+
+<h2>Technical Skills</h2>
+<div class="skills">
+  <b>Languages</b><span>Python, SQL, JavaScript, TypeScript</span>
+  <b>Data Processing</b><span>Pandas, NumPy, Scikit-learn, Matplotlib, PyMuPDF, Exploratory Data Analysis</span>
+  <b>Databases</b><span>MySQL, PostgreSQL, SQLite, ChromaDB, Pinecone, SQLAlchemy, Alembic</span>
+  <b>Pipelines / Queues</b><span>Document Ingestion Pipelines, Chunking and Embedding Pipelines, Celery, Redis, MinIO, WebSockets, Asyncio</span>
+  <b>Backend / APIs</b><span>FastAPI, REST APIs, Nginx, Postman</span>
+  <b>Cloud / DevOps</b><span>Amazon Web Services (AWS), Docker, Git, CI/CD, Vercel, Render</span>
+  <b>AI / LLM</b><span>RAG Architecture, LangChain, LiteLLM, Sentence Transformers, Groq, Ollama, Anthropic Claude API, OpenAI API, Model Context Protocol (MCP)</span>
+  <b>Methodologies</b><span>Agile, Scrum, System Design, Team Management</span>
+</div>
+
+<h2>Experience</h2>
+<div class="entry">
+  <div class="row"><h3>Techno Tackle Software Solutions</h3><span>Coimbatore, Tamil Nadu, India</span></div>
+  <div class="row"><i>AI/ML Engineer</i><span>Feb 2026 – Present</span></div>
+  <ul>
+    <li>Internal knowledge retrieval and document intelligence needed reliable, grounded answers.</li>
+    <li>Owned the design and development of in-house RAG systems and AI proofs of concept.</li>
+    <li>Built ChromaDB/Pinecone search with metadata filtering and FastAPI ingestion; mentored the team on AI/ML.</li>
+    <li>Built source-grounded response generation to control hallucinations.</li>
+  </ul>
+</div>
+
+<h2>Projects (In-house)</h2>
+<div class="entry">
+  <div class="row"><h3>TechnoTalk – Multi-Tenant Enterprise RAG SaaS Platform</h3><span>Lead Architect &amp; Full Stack Developer</span></div>
+  <i>FastAPI, MySQL 8, ChromaDB, LiteLLM, LangChain, PyMuPDF, Celery, Redis, MinIO, Docker</i>
+  <ul>
+    <li>Enterprises needed a multi-tenant RAG SaaS with strict data isolation across organizations.</li>
+    <li>Led architecture and end-to-end development of the platform.</li>
+    <li>Built org-scoped MySQL schemas, per-org ChromaDB isolation, PyMuPDF ingestion and Celery/Redis jobs.</li>
+    <li>Enabled 100+ LLM providers via LiteLLM and per-organization token and cost tracking.</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="row"><h3>TT Voice – AI Voice Banking Assistant</h3><span>Full Stack AI Developer</span></div>
+  <i>React, FastAPI, WebSockets, Asyncio, Groq, Sarvam AI, SQLite</i>
+  <ul>
+    <li>Voice banking needs natural, low-latency, multilingual conversation.</li>
+    <li>Developed the voice banking assistant across the full stack.</li>
+    <li>Streamed full-duplex audio over WebSockets with voice activity detection, Groq and Sarvam AI.</li>
+    <li>Achieved sub-500ms latency for multilingual speech-to-text and text-to-speech.</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="row"><h3>Cresio AI – AI Career Coach and Skill Gap Analyzer</h3><span>Full Stack AI Developer</span></div>
+  <i>React, TypeScript, FastAPI, MySQL, ChromaDB, Sentence Transformers, Groq</i>
+  <ul>
+    <li>Job seekers lacked a personalized way to identify skill gaps and plan career paths.</li>
+    <li>Owned full-stack development of the AI career coach.</li>
+    <li>Modeled a User Skill Graph and a 6-agent AI gateway; deployed on Vercel, Render, PlanetScale.</li>
+    <li>Drove gap analysis, roadmaps and assessments with transparent LLM failover.</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="row"><h3>MedBot – Clinical Knowledge Assistant</h3><span>Full Stack AI Developer</span></div>
+  <i>Python, FastAPI, ChromaDB, LangChain, Sentence Transformers</i>
+  <ul>
+    <li>Clinical teams need fast, trustworthy access to clinical documents without hallucinated answers.</li>
+    <li>Owned design and development of the clinical knowledge assistant.</li>
+    <li>Built RAG with top-3 retrieval, a 0.30 similarity gate, and PDF upload and indexing APIs.</li>
+    <li>Provided source-cited answers with admin-controlled document management.</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="row"><h3>LeadSense – AI Lead Qualification Platform</h3><span>Full Stack AI Developer</span></div>
+  <i>React, FastAPI, MySQL, ChromaDB, Groq, Ollama</i>
+  <ul>
+    <li>Sales teams needed automated lead qualification resilient to LLM downtime.</li>
+    <li>Owned full-stack development of the AI lead qualification platform.</li>
+    <li>Integrated Groq with Ollama fallback, BANT scoring and a React/FastAPI dashboard.</li>
+    <li>Built automated lead scoring, CSV/TXT export and role-based admin controls.</li>
+  </ul>
+</div>
+
+<h2>Education</h2>
+<div class="row"><p><b>M.Kumarasamy College of Engineering, Karur, Tamil Nadu</b> – MCA, Computer Science</p><span>2023 – 2025</span></div>
+<div class="row"><p><b>Manonmaniam Sundaranar University, Tirunelveli, Tamil Nadu</b> – B.Sc. Computer Science</p><span>Nov 2020 – Apr 2023</span></div>
+
+<h2>Certifications &amp; Languages</h2>
+<ul>
+  <li>Anthropic: Claude with the Anthropic API; Model Context Protocol (MCP); Claude Code in Action</li>
+  <li>HackerRank: SQL; Data Science</li>
+  <li>Languages: Tamil, English (Limited Working Proficiency)</li>
+</ul>
+</body>
+</html>
